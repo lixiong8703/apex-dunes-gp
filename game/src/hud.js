@@ -118,7 +118,7 @@ export function drawHud(ctx, race) {
       ctx.lineWidth = 2;
       ctx.stroke();
     }
-    text(ctx, race.phase === 'grid' ? 'GET READY' : 'LIGHTS OUT…', W / 2, y0 + 92, 22, '#fff', 'center');
+    text(ctx, race.phase === 'grid' ? 'GET READY' : 'LIGHTS…', W / 2, y0 + 92, 22, '#fff', 'center');
   }
   // 暂停
   if (race.paused) {

@@ -101,15 +101,15 @@ function buildBackground() {
     }
   }
 
-  // 看台：起点直道西侧色块 + 观众点
+  // 看台：起点直道西侧色块 + 观众点（西移，避免在 S 弯/发夹镜头边缘被裁）
   ctx.fillStyle = '#8c6fb8';
-  ctx.fillRect(140, 700, 130, 560);
+  ctx.fillRect(100, 700, 130, 560);
   ctx.fillStyle = '#6d4f9e';
-  ctx.fillRect(140, 700, 130, 28);
+  ctx.fillRect(100, 700, 130, 28);
   const rng2 = mulberry32(CONFIG.seed + 21);
   for (let i = 0; i < 220; i++) {
     ctx.fillStyle = ['#ff5a4e', '#ffd23e', '#4ecdc4', '#f5f0e6', '#2f6fe3'][i % 5];
-    ctx.fillRect(152 + rng2() * 106, 740 + rng2() * 500, 5, 5);
+    ctx.fillRect(112 + rng2() * 106, 740 + rng2() * 500, 5, 5);
   }
 
   // 装饰：仙人掌 / 岩石 / 棕榈
